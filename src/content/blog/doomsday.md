@@ -8,7 +8,7 @@ tags: ['FuckDisney']
 ## Why was I even excited ?
 I have been a huge Marvel fanboy since 2016. Since, then I have been following (all most) all MCU movies/shows (even the shitty ones) and reading marvel comics (not much). Even though MCU has been severely disappointing for me since [Endgame](https://www.imdb.com/title/tt4154796/) with some exceptions like [Loki](https://www.imdb.com/title/tt9140554/), [Shang Chi](https://www.imdb.com/title/tt9376612/), [MoonKnight](https://www.imdb.com/title/tt10234724/) (where the heck he is?), Spiderman movies; I still had very high hopes for Doomsday mainly due to [Spiderman: Brand New Day](https://www.imdb.com/title/tt22084616/) and with [Russo Brothers](https://www.imdb.com/list/ls503558742/) directing. Also, **Dr. Doom** is hands-down my top 2 favourite villians of all time along with **Magneto**. And with such crazy marketing I was sure Disney can't fuck up this. Unfortunately, they did ... the movie was literally the opposite of what I expect from MCU. So many plot holes, no logic anywhere, just fanservice.
 
-*If I has a nickel for everything Disney fucked up my favourite franchise, I would have two nickels. Which isn't a lot, but it's so annoying (first Star Wars, now MCU)*
+*If I has a nickel everytime Disney fucked up my favourite franchise, I would have two nickels. Which isn't a lot, but it's so annoying (first Star Wars, now MCU)*
 
 ## Plotholes
 1. How was Loki able to go to Steve Rogers while holding all the timelines? He clearly became God of Stories as there was multiverse tree at the back of his TVA card
@@ -49,3 +49,9 @@ I have been a huge Marvel fanboy since 2016. Since, then I have been following (
 2. Mystique dying off screen
 3. All capturing happens off screen including Wanda, Strange, Hulk, Captain Marvel, Spiderman, etc
 4. Doom destroying all multiverses except 4 off screen. How did he even get the power to travel through Multiverses?
+
+
+If you want to watch Avengers which are actually good I highly recommend [Avengers: Earth's Mightiest Heroes](https://www.imdb.com/title/tt1626038/)
+
+
+![Wasp](/images/blog/wasp.jpg)
